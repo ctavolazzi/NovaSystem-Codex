@@ -44,6 +44,9 @@ dependencies = [
     "rich>=13.0.0",
     "typer>=0.9.0",
 
+    # Agents
+    "crewai>=0.1.0",
+
     # API (optional but included)
     "fastapi>=0.104.0",
     "uvicorn>=0.24.0",
@@ -80,6 +83,7 @@ dev = [
 ]
 
 [project.scripts]
+waft = "novasystem.main:app"
 novasystem = "novasystem.cli:main"
 nova = "novasystem.cli:main"
 novasystem-web = "novasystem.ui.web:main"
@@ -92,7 +96,7 @@ Repository = "https://github.com/ctavolazzi/NovaSystem"
 Issues = "https://github.com/ctavolazzi/NovaSystem/issues"
 
 [tool.setuptools]
-packages = ["novasystem"]
+packages = ["novasystem", "novasystem.core", "novasystem.templates"]
 
 [tool.setuptools.package-data]
 novasystem = ["py.typed"]
