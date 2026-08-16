@@ -8,7 +8,7 @@ Run the setup script:
 
 ```bash
 cd /Users/ctavolazzi/Code/active/NovaSystem-Codex
-./setup_waft_repo.sh ../waft
+./scripts/setup_waft_repo.sh ../waft
 ```
 
 This will:

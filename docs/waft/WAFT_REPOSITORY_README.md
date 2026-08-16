@@ -8,7 +8,7 @@ I've created a setup script to automate the extraction:
 
 ```bash
 cd /Users/ctavolazzi/Code/active/NovaSystem-Codex
-./setup_waft_repo.sh ../waft
+./scripts/setup_waft_repo.sh ../waft
 ```
 
 This will:
