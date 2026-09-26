@@ -5,6 +5,13 @@
 
 This document provides comprehensive guidance for AI assistants (like Claude, ChatGPT, etc.) working with the NovaSystem codebase. It explains the project structure, development workflows, coding conventions, and key architectural patterns.
 
+> **Read first (updated 2026-09-26).** This guide describes v0.3.4. Commit
+> `af0dde2` (2026-03-27) reset the package to v0.4.0a1: `novasystem/` now holds
+> only `__init__.py` and `bot.py`, and `tests/` holds only `test_bot.py`. The
+> `cli/`, `core/`, `tools/`, `api/`, `ui/` and other modules listed below do not
+> exist on this branch. Browse them at the `v0.3.4` tag. Trust
+> `pyproject.toml` and the file tree over this document until it is rewritten.
+
 ---
 
 ## Table of Contents
