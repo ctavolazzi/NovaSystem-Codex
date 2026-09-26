@@ -1,5 +1,14 @@
 # NovaSystem CLI
 
+> **Status, March 2026: fresh start (v0.4.0a1).** The package was stripped
+> down to a single `Bot` class in `novasystem/bot.py` (one dependency,
+> `anthropic`, 7 tests). Most of what this README describes below (the `./nova`
+> CLI, the Nova Process agents, memory, the decision matrix) is **not in the
+> current code**. It lives at the git tag
+> [`v0.3.4`](https://github.com/ctavolazzi/NovaSystem-Codex/tree/v0.3.4):
+> `git checkout v0.3.4` to run it. The sections below are kept as the record
+> of that version until the new code grows into them.
+
 🧠 **NovaSystem** is a multi-agent problem-solving framework powered by AI. It orchestrates multiple expert agents (DCE, CAE, Domain Experts) through the **Nova Process** to analyze complex problems and synthesize comprehensive solutions.
 
 > **303 tests passing** | **6 interactive demos** | **v0.3.2**
